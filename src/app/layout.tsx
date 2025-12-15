@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
+
 const NunitoSans = Nunito({
   variable: "--font-nunoto-sans",
   subsets: ["latin"],
